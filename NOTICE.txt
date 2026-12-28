@@ -2,6 +2,46 @@ Leaflight • Distribution notices
 
 Little Brother by Cory Doctorow (2008) · https://craphound.com/littlebrother/download/ · CC BY-NC-SA 3.0 · https://creativecommons.org/licenses/by-nc-sa/3.0/ · Original text included unchanged. Leaflight separates the story from the dedications and supporting material for on-device narration. Adaptations must retain attribution and the same license when shared. Noncommercial use only.
 
+For the Win · Cory Doctorow · 2010
+https://craphound.com/ftw/Cory_Doctorow_-_For_the_Win.txt
+CC BY-NC-SA 3.0 · https://creativecommons.org/licenses/by-nc-sa/3.0/
+Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
+
+Makers · Cory Doctorow · 2009
+https://craphound.com/makers/Cory_Doctorow_-_Makers.txt
+CC BY-NC-SA 3.0 · https://creativecommons.org/licenses/by-nc-sa/3.0/
+Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
+
+When Sysadmins Ruled the Earth · Cory Doctorow · 2007
+https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_When_Sysadmins_Ruled_the_Earth.txt
+CC BY-NC-SA 2.5 · https://creativecommons.org/licenses/by-nc-sa/2.5/
+Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
+
+Printcrime · Cory Doctorow · 2007
+https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_Printcrime.txt
+CC BY-NC-SA 2.5 · https://creativecommons.org/licenses/by-nc-sa/2.5/
+Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
+
+Anda’s Game · Cory Doctorow · 2007
+https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_Andas_Game.txt
+CC BY-NC-SA 2.5 · https://creativecommons.org/licenses/by-nc-sa/2.5/
+Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
+
+I, Robot · Cory Doctorow · 2007
+https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_I_Robot.txt
+CC BY-NC-SA 2.5 · https://creativecommons.org/licenses/by-nc-sa/2.5/
+Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
+
+After the Siege · Cory Doctorow · 2007
+https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_After_the_Siege.txt
+CC BY-NC-SA 2.5 · https://creativecommons.org/licenses/by-nc-sa/2.5/
+Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
+
+I, Row-Boat · Cory Doctorow · 2007
+https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_I_Row-Boat.txt
+CC BY-NC-SA 2.5 · https://creativecommons.org/licenses/by-nc-sa/2.5/
+Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
+
 Kokoro-82M v1.0 by hexgrad. ONNX conversion and English voices af_heart and am_michael by onnx-community, Apache-2.0. The Q8 file is transferred in pieces and reconstructed byte for byte on the device.
 
 https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231
@@ -35,6 +75,212 @@ https://www.gutenberg.org/ebooks/2852
 https://www.gutenberg.org/ebooks/1342
 
 https://www.gutenberg.org/ebooks/1952
+
+https://www.gutenberg.org/ebooks/11
+
+https://www.gutenberg.org/ebooks/16
+
+https://www.gutenberg.org/ebooks/35
+
+https://www.gutenberg.org/ebooks/36
+
+https://www.gutenberg.org/ebooks/43
+
+https://www.gutenberg.org/ebooks/45
+
+https://www.gutenberg.org/ebooks/46
+
+https://www.gutenberg.org/ebooks/55
+
+https://www.gutenberg.org/ebooks/62
+
+https://www.gutenberg.org/ebooks/73
+
+https://www.gutenberg.org/ebooks/76
+
+https://www.gutenberg.org/ebooks/84
+
+https://www.gutenberg.org/ebooks/98
+
+https://www.gutenberg.org/ebooks/105
+
+https://www.gutenberg.org/ebooks/113
+
+https://www.gutenberg.org/ebooks/120
+
+https://www.gutenberg.org/ebooks/158
+
+https://www.gutenberg.org/ebooks/161
+
+https://www.gutenberg.org/ebooks/164
+
+https://www.gutenberg.org/ebooks/174
+
+https://www.gutenberg.org/ebooks/175
+
+https://www.gutenberg.org/ebooks/204
+
+https://www.gutenberg.org/ebooks/209
+
+https://www.gutenberg.org/ebooks/215
+
+https://www.gutenberg.org/ebooks/219
+
+https://www.gutenberg.org/ebooks/223
+
+https://www.gutenberg.org/ebooks/244
+
+https://www.gutenberg.org/ebooks/284
+
+https://www.gutenberg.org/ebooks/285
+
+https://www.gutenberg.org/ebooks/330
+
+https://www.gutenberg.org/ebooks/345
+
+https://www.gutenberg.org/ebooks/434
+
+https://www.gutenberg.org/ebooks/498
+
+https://www.gutenberg.org/ebooks/521
+
+https://www.gutenberg.org/ebooks/541
+
+https://www.gutenberg.org/ebooks/558
+
+https://www.gutenberg.org/ebooks/559
+
+https://www.gutenberg.org/ebooks/560
+
+https://www.gutenberg.org/ebooks/583
+
+https://www.gutenberg.org/ebooks/611
+
+https://www.gutenberg.org/ebooks/766
+
+https://www.gutenberg.org/ebooks/768
+
+https://www.gutenberg.org/ebooks/807
+
+https://www.gutenberg.org/ebooks/834
+
+https://www.gutenberg.org/ebooks/1023
+
+https://www.gutenberg.org/ebooks/1155
+
+https://www.gutenberg.org/ebooks/1184
+
+https://www.gutenberg.org/ebooks/1259
+
+https://www.gutenberg.org/ebooks/1260
+
+https://www.gutenberg.org/ebooks/1400
+
+https://www.gutenberg.org/ebooks/1695
+
+https://www.gutenberg.org/ebooks/1872
+
+https://www.gutenberg.org/ebooks/2097
+
+https://www.gutenberg.org/ebooks/2641
+
+https://www.gutenberg.org/ebooks/2688
+
+https://www.gutenberg.org/ebooks/5308
+
+https://www.gutenberg.org/ebooks/6840
+
+https://www.gutenberg.org/ebooks/9297
+
+https://www.gutenberg.org/ebooks/9807
+
+https://www.gutenberg.org/ebooks/11012
+
+https://www.gutenberg.org/ebooks/11128
+
+https://www.gutenberg.org/ebooks/11493
+
+https://www.gutenberg.org/ebooks/12187
+
+https://www.gutenberg.org/ebooks/16389
+
+https://www.gutenberg.org/ebooks/20727
+
+https://www.gutenberg.org/ebooks/20912
+
+https://www.gutenberg.org/ebooks/21530
+
+https://www.gutenberg.org/ebooks/25919
+
+https://www.gutenberg.org/ebooks/28346
+
+https://www.gutenberg.org/ebooks/28644
+
+https://www.gutenberg.org/ebooks/32256
+
+https://www.gutenberg.org/ebooks/58820
+
+https://www.gutenberg.org/ebooks/58866
+
+https://www.gutenberg.org/ebooks/61168
+
+https://www.gutenberg.org/ebooks/61221
+
+https://www.gutenberg.org/ebooks/61262
+
+https://www.gutenberg.org/ebooks/62963
+
+https://www.gutenberg.org/ebooks/64317
+
+https://www.gutenberg.org/ebooks/65238
+
+https://www.gutenberg.org/ebooks/66446
+
+https://www.gutenberg.org/ebooks/67138
+
+https://www.gutenberg.org/ebooks/67160
+
+https://www.gutenberg.org/ebooks/67173
+
+https://www.gutenberg.org/ebooks/70008
+
+https://www.gutenberg.org/ebooks/70114
+
+https://www.gutenberg.org/ebooks/70432
+
+https://www.gutenberg.org/ebooks/70634
+
+https://www.gutenberg.org/ebooks/70788
+
+https://www.gutenberg.org/ebooks/72719
+
+https://www.gutenberg.org/ebooks/72824
+
+https://www.gutenberg.org/ebooks/72855
+
+https://www.gutenberg.org/ebooks/73295
+
+https://www.gutenberg.org/ebooks/75157
+
+https://www.gutenberg.org/ebooks/75201
+
+https://www.gutenberg.org/ebooks/75288
+
+https://www.gutenberg.org/ebooks/75359
+
+https://www.gutenberg.org/ebooks/75476
+
+https://www.gutenberg.org/ebooks/77600
+
+https://www.gutenberg.org/ebooks/77601
+
+https://www.gutenberg.org/ebooks/78084
+
+https://www.gutenberg.org/ebooks/78157
+
+https://www.gutenberg.org/ebooks/78220
+
+https://www.gutenberg.org/ebooks/78342
 
 https://www.gutenberg.org/ebooks/2014
 

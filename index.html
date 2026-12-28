@@ -7,8 +7,8 @@
     <title>Leaflight · Audiobooks</title>
     <link rel="manifest" href="./app.webmanifest" />
     <link rel="apple-touch-icon" href="./icon192.png" />
-    <script type="module" crossorigin src="./index-CHPpyMzu.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-CabzPrHu.css">
+    <script type="module" crossorigin src="./index-BAbtN9sl.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-C2kRNqxC.css">
   </head>
   <body>
     <header>
@@ -25,36 +25,29 @@
           <button id="import">＋ Import book</button
           ><input type="file" hidden accept=".epub,.txt" id="file" />
         </div>
-        <div class="row">
-          <input type="search" id="search" placeholder="Search library" aria-label="Search books" /><select
-            id="filter"
-            aria-label="Filter library"
-          >
-            <option value="">All books</option>
-          </select>
-        </div>
-        <div id="shelf"></div>
+        <input type="search" id="search" placeholder="Search by title, author or genre"
+          aria-label="Search all books" aria-controls="results externalResults" autocomplete="off" enterkeyhint="search" />
         <details id="discover">
-          <summary>Discover Books</summary>
+          <summary>Discover Books <span class="note" id="discoverCount"></span></summary>
           <div class="group" id="collection" role="group" aria-label="Browse books">
-            <button data-view="all" aria-pressed="true">All titles</button>
-            <button data-view="ready" aria-pressed="false">Ready here</button>
-            <button data-view="sites" aria-pressed="false">More sites</button>
+            <button data-view="all" aria-pressed="true">All books</button>
+            <button data-view="ready" aria-pressed="false">Offline</button>
+            <button data-view="sites" aria-pressed="false">Other sites</button>
           </div>
           <div id="finder">
             <div class="row">
-              <input type="search" id="lookup" aria-label="Search Discover Books"
-                placeholder="Title, author or Gutenberg link" />
               <select id="genre" aria-label="Genre">
                 <option value="">All genres</option>
               </select>
+              <p class="note" id="catalogInfo" aria-live="polite">Loading the catalog…</p>
             </div>
-            <p class="note" id="catalogInfo" aria-live="polite">Loading the catalog…</p>
             <div id="results" role="region" aria-label="Book results" tabindex="0"></div>
             <button id="more" hidden>Show more</button>
           </div>
-          <div id="sites" hidden>
-            <p class="note">These sites open in a new tab. Check that the book is free and that you can use it for narration.</p>
+          <div id="sites" tabindex="-1" hidden>
+            <p class="note">These books require a separate download. Search above for Kobo picks and the wider Gutenberg catalog, or browse a site below.</p>
+            <div id="externalResults" hidden></div>
+            <button id="externalMore" hidden>Show more links</button>
             <div class="site-list">
               <a href="https://www.obooko.com/category/crime-thriller-mystery-books?format=epub" target="_blank" rel="noreferrer">
                 Obooko ↗<span>Crime, mysteries and thrillers in EPUB. The first download needs no account.</span>
@@ -78,12 +71,21 @@
             <p class="note">On Kobo, check Book details for “DRM-Free”. Add the free book, then choose
               <a href="https://help.kobo.com/hc/en-us/articles/360019527954-Download-books-from-your-Kobo-account-to-export-to-another-device-or-app" target="_blank" rel="noreferrer">My Books → ⋯ → Download</a>.
             </p>
-          </div>
-          <div id="catalogHelp" class="row">
+            <div id="catalogHelp" class="row">
             <span class="note">From another site? Save a permitted, DRM-free EPUB to Files, then import it here.</span>
             <button id="importDiscovery">Import book</button>
+            </div>
           </div>
         </details>
+        <div id="saved">
+          <div class="row">
+            <small>My books</small>
+            <select id="filter" aria-label="Filter library">
+              <option value="">All saved books</option>
+            </select>
+          </div>
+          <div id="shelf"></div>
+        </div>
       </section>
       <div class="grid">
         <section id="voice">
