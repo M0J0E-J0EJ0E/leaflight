@@ -7,8 +7,8 @@
     <title>Leaflight · Audiobooks</title>
     <link rel="manifest" href="./app.webmanifest" />
     <link rel="apple-touch-icon" href="./icon192.png" />
-    <script type="module" crossorigin src="./index-D-OGfya2.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-buWUFIJN.css">
+    <script type="module" crossorigin src="./index-CHPpyMzu.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-CabzPrHu.css">
   </head>
   <body>
     <header>
@@ -35,31 +35,54 @@
         </div>
         <div id="shelf"></div>
         <details id="discover">
-          <summary>Browse Project Gutenberg</summary>
-          <p class="note" id="catalogInfo">Loading the catalog…</p>
-          <div class="row">
-            <input
-              type="search"
-              id="lookup"
-              aria-label="Search Project Gutenberg"
-              placeholder="Title, author, number or link"
-            />
-            <select id="genre" aria-label="Gutenberg shelf">
-              <option value="">All fiction</option>
-              <option value="mystery">Mystery & suspense</option>
-              <option value="romance">Romance</option>
-              <option value="science fiction">Science fiction</option>
-              <option value="adventure">Adventure</option>
-            </select>
+          <summary>Discover Books</summary>
+          <div class="group" id="collection" role="group" aria-label="Browse books">
+            <button data-view="all" aria-pressed="true">All titles</button>
+            <button data-view="ready" aria-pressed="false">Ready here</button>
+            <button data-view="sites" aria-pressed="false">More sites</button>
           </div>
-          <p class="note">
-            <span id="catalogHelp">Choose books you may use in your country. Downloads use a Gutenberg mirror. If unavailable, open
-            the book on
-            <a href="https://www.gutenberg.org/ebooks/" target="_blank" rel="noreferrer">Gutenberg</a>, save
-            the EPUB to Files and tap Import book.</span>
-          </p>
-          <div id="results"></div>
-          <button id="more" hidden>Show more</button>
+          <div id="finder">
+            <div class="row">
+              <input type="search" id="lookup" aria-label="Search Discover Books"
+                placeholder="Title, author or Gutenberg link" />
+              <select id="genre" aria-label="Genre">
+                <option value="">All genres</option>
+              </select>
+            </div>
+            <p class="note" id="catalogInfo" aria-live="polite">Loading the catalog…</p>
+            <div id="results" role="region" aria-label="Book results" tabindex="0"></div>
+            <button id="more" hidden>Show more</button>
+          </div>
+          <div id="sites" hidden>
+            <p class="note">These sites open in a new tab. Check that the book is free and that you can use it for narration.</p>
+            <div class="site-list">
+              <a href="https://www.obooko.com/category/crime-thriller-mystery-books?format=epub" target="_blank" rel="noreferrer">
+                Obooko ↗<span>Crime, mysteries and thrillers in EPUB. The first download needs no account.</span>
+              </a>
+              <a href="https://www.kobo.com/us/en/list/free-ebooks-mystery-thriller/31mosbI7uk-63MNy5qiViw" target="_blank" rel="noreferrer">
+                Kobo mysteries &amp; thrillers ↗<span>Look for free, DRM-free editions. A Kobo account is required.</span>
+              </a>
+              <a href="https://www.kobo.com/us/en/p/free-ebooks" target="_blank" rel="noreferrer">
+                Kobo free books ↗<span>Romance, science fiction and more. Choose Free to avoid a subscription.</span>
+              </a>
+              <a href="https://bookviewcafe.com/book/welcome-to-book-view-cafe-bundle-2/" target="_blank" rel="noreferrer">
+                Book View Café ↗<span>Three novels with a newsletter signup and coupon.</span>
+              </a>
+              <a href="https://standardebooks.org/ebooks/agatha-christie" target="_blank" rel="noreferrer">
+                Standard Ebooks ↗<span>Agatha Christie mysteries. Open an individual book and choose EPUB.</span>
+              </a>
+              <a href="https://www.gutenberg.org/ebooks/" target="_blank" rel="noreferrer">
+                Project Gutenberg ↗<span>Browse the full collection, including books outside the English fiction index.</span>
+              </a>
+            </div>
+            <p class="note">On Kobo, check Book details for “DRM-Free”. Add the free book, then choose
+              <a href="https://help.kobo.com/hc/en-us/articles/360019527954-Download-books-from-your-Kobo-account-to-export-to-another-device-or-app" target="_blank" rel="noreferrer">My Books → ⋯ → Download</a>.
+            </p>
+          </div>
+          <div id="catalogHelp" class="row">
+            <span class="note">From another site? Save a permitted, DRM-free EPUB to Files, then import it here.</span>
+            <button id="importDiscovery">Import book</button>
+          </div>
         </details>
       </section>
       <div class="grid">

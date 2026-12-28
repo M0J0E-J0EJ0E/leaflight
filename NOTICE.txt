@@ -1,5 +1,7 @@
 Leaflight • Distribution notices
 
+Little Brother by Cory Doctorow (2008) · https://craphound.com/littlebrother/download/ · CC BY-NC-SA 3.0 · https://creativecommons.org/licenses/by-nc-sa/3.0/ · Original text included unchanged. Leaflight separates the story from the dedications and supporting material for on-device narration. Adaptations must retain attribution and the same license when shared. Noncommercial use only.
+
 Kokoro-82M v1.0 by hexgrad. ONNX conversion and English voices af_heart and am_michael by onnx-community, Apache-2.0. The Q8 file is transferred in pieces and reconstructed byte for byte on the device.
 
 https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231
@@ -16,15 +18,23 @@ https://www.gnu.org/licenses/gpl-3.0.html
 
 Project Gutenberg • Original files with license text included. Check your local copyright laws. Catalog derived from the Project Gutenberg public domain metadata feed.
 
-https://www.gutenberg.org/ebooks/1342
+https://www.gutenberg.org/ebooks/69087
 
 https://www.gutenberg.org/ebooks/1661
 
-https://www.gutenberg.org/ebooks/1952
+https://www.gutenberg.org/ebooks/67979
+
+https://www.gutenberg.org/ebooks/60
+
+https://www.gutenberg.org/ebooks/31979
+
+https://www.gutenberg.org/ebooks/863
 
 https://www.gutenberg.org/ebooks/2852
 
-https://www.gutenberg.org/ebooks/863
+https://www.gutenberg.org/ebooks/1342
+
+https://www.gutenberg.org/ebooks/1952
 
 https://www.gutenberg.org/ebooks/2014
 
