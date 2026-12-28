@@ -42,6 +42,72 @@ https://craphound.com/overclocked/Cory_Doctorow_-_Overclocked_-_I_Row-Boat.txt
 CC BY-NC-SA 2.5 · https://creativecommons.org/licenses/by-nc-sa/2.5/
 Original file included unchanged. Leaflight groups scenes for narration and moves dedications and supporting material to credits. Retain attribution and share adaptations under the same license. Noncommercial use only.
 
+Fatal Invitation · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/fatal-invitation
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+Properly Dead · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/properly-dead
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+Nigrani · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/nigrani
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+Khamosh Cheekhein · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/khamosh-cheekhein
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+When I Grow Too Old to Dream · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/when-i-grow-too-old-to-dream
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+Apraadhi · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/apraadhi
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+Dastak (The Knock) · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/dastak-the-knock
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+The Collector’s Keys · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/the-collectors-keys
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+Masala Chai Aur Jasoos · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/masala-chai-aur-jasoos
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+Lifeline · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/lifeline
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
+Andhera: The Darkness Within · © Atharva Inamdar · The Book Nexus
+https://atharvainamdar.com/read/andhera-the-darkness-within
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+https://atharvainamdar.com/license
+Original wording. The online reading edition is formatted as plain text with chapter navigation and separate front matter. Noncommercial use only. Keep narration private. Share only the original work with attribution and license.
+
 Kokoro-82M v1.0 by hexgrad. ONNX conversion and English voices af_heart and am_michael by onnx-community, Apache-2.0. The Q8 file is transferred in pieces and reconstructed byte for byte on the device.
 
 https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231

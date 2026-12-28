@@ -1,6 +1,6 @@
 
-const name='leaflight-shell-pages-df780cd6d710a976'
-self.oninstall=e=>e.waitUntil(caches.open(name).then(c=>c.addAll(["index-BAbtN9sl.js","index-C2kRNqxC.css","index.html","worker-bDb24vv-.js","app.webmanifest","icon192.png","icon512.png","lodger.txt","catalog.json","little-brother.txt","pg-69087.epub","pg-1661.epub","pg-67979.epub","pg-60.epub","pg-31979.epub","pg-863.epub","pg-2852.epub","pg-1342.epub","pg-1952.epub","NOTICE.txt"])))
+const name='leaflight-shell-pages-22e9f7b47220cc8b'
+self.oninstall=e=>e.waitUntil(caches.open(name).then(c=>c.addAll(["index-C2kRNqxC.css","index-CwD4K0jX.js","index.html","worker-bDb24vv-.js","app.webmanifest","icon192.png","icon512.png","lodger.txt","catalog.json","little-brother.txt","pg-69087.epub","pg-1661.epub","pg-67979.epub","pg-60.epub","pg-31979.epub","pg-863.epub","pg-2852.epub","pg-1342.epub","pg-1952.epub","NOTICE.txt"])))
 self.onactivate=e=>e.waitUntil((async()=>{
   for(const key of await caches.keys()) if(key.startsWith('leaflight-shell-pages-')&&key!==name) await caches.delete(key)
   await clients.claim()
