@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#133e3c" />
+    <title>Leaflight · Audiobooks</title>
+    <link rel="manifest" href="./app.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon192.png" />
+    <script type="module" crossorigin src="./index-D-OGfya2.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-buWUFIJN.css">
+  </head>
+  <body>
+    <header>
+      <strong><img src="./icon192.png" width="38" alt="" /> Leaflight</strong>
+      <nav>
+        <a href="#library">Library</a><a href="#voice">Narrator</a><a href="#player">Now Playing</a>
+      </nav>
+      <button id="theme" aria-label="Switch theme">◐</button>
+    </header>
+    <main>
+      <section id="library">
+        <div class="row">
+          <h1>Library</h1>
+          <button id="import">＋ Import book</button
+          ><input type="file" hidden accept=".epub,.txt" id="file" />
+        </div>
+        <div class="row">
+          <input type="search" id="search" placeholder="Search library" aria-label="Search books" /><select
+            id="filter"
+            aria-label="Filter library"
+          >
+            <option value="">All books</option>
+          </select>
+        </div>
+        <div id="shelf"></div>
+        <details id="discover">
+          <summary>Browse Project Gutenberg</summary>
+          <p class="note" id="catalogInfo">Loading the catalog…</p>
+          <div class="row">
+            <input
+              type="search"
+              id="lookup"
+              aria-label="Search Project Gutenberg"
+              placeholder="Title, author, number or link"
+            />
+            <select id="genre" aria-label="Gutenberg shelf">
+              <option value="">All fiction</option>
+              <option value="mystery">Mystery & suspense</option>
+              <option value="romance">Romance</option>
+              <option value="science fiction">Science fiction</option>
+              <option value="adventure">Adventure</option>
+            </select>
+          </div>
+          <p class="note">
+            <span id="catalogHelp">Choose books you may use in your country. Downloads use a Gutenberg mirror. If unavailable, open
+            the book on
+            <a href="https://www.gutenberg.org/ebooks/" target="_blank" rel="noreferrer">Gutenberg</a>, save
+            the EPUB to Files and tap Import book.</span>
+          </p>
+          <div id="results"></div>
+          <button id="more" hidden>Show more</button>
+        </details>
+      </section>
+      <div class="grid">
+        <section id="voice">
+          <small>01 &nbsp; / &nbsp; Narrator</small>
+          <h2>Choose a voice</h2>
+          <div class="group" id="narrators" role="group" aria-label="American narrators"></div>
+          <p id="quote"></p>
+          <button id="preview">▷ &nbsp; Preview <span id="name"></span></button>
+          <audio id="sample" hidden controls aria-label="Narrator preview"></audio>
+          <p class="note" id="pack"></p>
+        </section>
+        <section id="player">
+          <small>02 &nbsp; / &nbsp; Now playing</small>
+          <h2 id="title"></h2>
+          <p class="note" id="gutenbergNotice" hidden>This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at <a href="https://www.gutenberg.org/policy/license.html" target="_blank" rel="noreferrer">www.gutenberg.org</a>. If you are not located in the United States, you will have to check the laws of the country where you are located before using this eBook.</p>
+          <select id="chapter" aria-label="Chapter"></select>
+          <p id="ready"></p>
+          <button class="primary" id="create">Create Audiobook</button>
+          <audio id="audio" controls aria-label="Chapter playback"></audio>
+          <div class="row">
+            <button id="back" aria-label="Back 15 seconds">−15 s</button
+            ><button id="forward" aria-label="Forward 15 seconds">+15 s</button>
+            <select id="speed" aria-label="Speed">
+              <option>0.75×</option>
+              <option selected>1×</option>
+              <option>1.25×</option>
+              <option>1.5×</option>
+              <option>2×</option>
+            </select>
+            <select id="sleep" aria-label="Sleep timer">
+              <option value="0">Sleep off</option>
+              <option>10 min</option>
+              <option>20 min</option>
+              <option>45 min</option>
+            </select>
+          </div>
+          <div class="row">
+            <button id="mark">Bookmark</button><button id="jump">Return</button
+            ><a hidden id="save" download>Save WAV ↓</a>
+          </div>
+        </section>
+      </div>
+      <aside>
+        <span role="status" id="status">Preparing library…</span><button hidden id="stop">Cancel</button>
+      </aside>
+      <details>
+        <summary>Book text &amp; credits</summary>
+        <details>
+          <summary>Source &amp; license</summary>
+          <a id="epub" hidden download>Save original EPUB ↓</a>
+          <pre id="license"></pre>
+        </details>
+        <pre id="text"></pre>
+      </details>
+      <details>
+        <summary>Storage &amp; diagnostics</summary>
+        <p id="network"></p>
+        <p>
+          <a href="./NOTICE.txt" target="_blank" rel="noopener">Notices</a> · Kokoro 82M v1.0 · Q8 · WASM ·
+          kokoro-js 1.2.1
+        </p>
+        <pre id="stats"></pre>
+        <div class="row">
+          <button id="download">Download voices</button><button id="clear">Remove voices</button
+          ><button id="erase">Delete chapter audio</button><button id="remove">Remove book</button>
+        </div>
+      </details>
+    </main>
+  </body>
+</html>
